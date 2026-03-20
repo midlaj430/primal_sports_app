@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "957934030195",
+    "project_id": "primal-sports-app-84b2c",
+    "storage_bucket": "primal-sports-app-84b2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957934030195:android:b053b8ea76c68e0e108906",
+        "android_client_info": {
+          "package_name": "com.primal.sports.primal_sports_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "957934030195-9dhej55u1kfgvr7e0r26gc64d66j3c5c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.primal.sports.primal_sports_app",
+            "certificate_hash": "149563216d5e7203e120e14f496752536ac1453c"
+          }
+        },
+        {
+          "client_id": "957934030195-ugu7ek7cpn0t5c19fmus6ah2t0qhvbe0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiH7pN8kekaeb9KrbvAlFtdYsCZfN4k4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "957934030195-ugu7ek7cpn0t5c19fmus6ah2t0qhvbe0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "957934030195-u74jtel55j8jj007f54isnrdhjc30c1d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.primal.sports.primalSportsApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

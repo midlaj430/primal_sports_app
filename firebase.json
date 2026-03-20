@@ -1,0 +1,38 @@
+{
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "primal-sports-app-84b2c",
+          "appId": "1:957934030195:android:b053b8ea76c68e0e108906",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "primal-sports-app-84b2c",
+          "configurations": {
+            "android": "1:957934030195:android:b053b8ea76c68e0e108906",
+            "ios": "1:957934030195:ios:09a1aa8b7c654c58108906",
+            "macos": "1:957934030195:ios:09a1aa8b7c654c58108906",
+            "web": "1:957934030195:web:030df6a7f28f6856108906",
+            "windows": "1:957934030195:web:1a20f79336a9ffeb108906"
+          }
+        }
+      }
+    }
+  },
+  "extensions": {
+    "firestore-bigquery-export": "firebase/firestore-bigquery-export@0.2.10"
+  }
+}
